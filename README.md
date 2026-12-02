@@ -35,4 +35,4 @@ JDK 25 · Spring Boot 4.0.10 · Spring Cloud 2025.1.5 · MySQL 8.4 · Redis 8 ·
 
 ## 许可
 
-心飞系列多为 Business Source License 1.1：个人学习、毕设、自用免费，商用需书面授权；课程项目为 Apache-2.0。具体以各仓库 LICENSE 为准。
+心飞系列采用双许可：默认 AGPL-3.0（OSI 认证的开源协议），可免费使用、修改、分发，包括商业用途；通过网络向用户提供服务时须公开修改后的源码，需要闭源商用可购买商业许可。课程项目为 Apache-2.0，工具类项目为 MIT。具体以各仓库 LICENSE 为准。

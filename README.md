@@ -6,7 +6,7 @@
 
 16 个心飞系列项目 · 双平台演示 · 全部可本地启动
 
-[项目导航](https://github.com/itxinfei/hub) · [Gitee](https://gitee.com/itxinfei) · [GitHub](https://github.com/itxinfei)
+[项目导航](https://itxinfei.github.io/hub/) · [仓库](https://github.com/itxinfei/hub) · [Gitee](https://gitee.com/itxinfei) · [GitHub](https://github.com/itxinfei)
 
 </div>
 
@@ -27,7 +27,7 @@
 | [心飞笔记](https://github.com/itxinfei/xfmd) | Windows 桌面 Markdown 编辑器，本地优先 | [仓库](https://github.com/itxinfei/xfmd) |
 | [pm-ai-skill](https://github.com/itxinfei/pm-ai-skill) | 产品经理 76 个能力模块的 AI 助手 | [npm](https://www.npmjs.com/package/@itxinfei/pm-ai-skill) |
 
-完整清单见 [项目导航](https://github.com/itxinfei/hub)，按「在维护 / 学习归档」分开。
+完整清单见 [项目导航](https://itxinfei.github.io/hub/)，按「在维护 / 学习归档」分开，支持搜索。
 
 ## 技术栈
 

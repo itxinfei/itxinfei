@@ -6,7 +6,7 @@
 
 16 个心飞系列项目 · 双平台演示 · 全部可本地启动
 
-[项目导航](https://itxinfei.github.io/hub/) · [仓库](https://github.com/itxinfei/hub) · [Gitee](https://gitee.com/itxinfei) · [GitHub](https://github.com/itxinfei)
+[项目导航](https://itxinfei.github.io/hub/) · [仓库](https://github.com/itxinfei/hub) · [Gitee](https://gitee.com/itxinfei) · [GitHub](https://github.com/itxinfei) · [联系](#联系)
 
 </div>
 
@@ -32,6 +32,15 @@
 ## 技术栈
 
 JDK 25 · Spring Boot 4.0.10 · Spring Cloud 2025.1.5 · MySQL 8.4 · Redis 8 · Nacos · Seata · Elasticsearch · Vue 3.5 · uni-app · Tauri 2
+
+## 联系
+
+技术问题、bug 反馈、合作与闭源商用授权，都可以直接找我：
+
+- 邮箱：[747011882@qq.com](mailto:747011882@qq.com)
+- QQ：747011882 · QQ 群：[661543188](https://qm.qq.com/cgi-bin/qm/qr?k=gNgch-wCkfUu-QbI7DZSudrax2BN7vY0)
+- 微信公众号：心飞为你飞
+- Gitee：[gitee.com/itxinfei](https://gitee.com/itxinfei) · GitHub：[github.com/itxinfei](https://github.com/itxinfei)
 
 ## 许可
 

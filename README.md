@@ -25,7 +25,7 @@
 | [心飞健康](https://github.com/itxinfei/xfjk) | 体检预约 + 健康评估，两条业务线共库 | [打开](https://itxinfei-xfjk.pages.dev/xfjk/) |
 | [心飞交友](https://github.com/itxinfei/xfjy) | 卡片匹配、圈子、短视频、IM 的社交平台 | [打开](https://itxinfei-xfjy.pages.dev/xfjy/) |
 | [心飞笔记](https://github.com/itxinfei/xfmd) | Windows 桌面 Markdown 编辑器，本地优先 | [仓库](https://github.com/itxinfei/xfmd) |
-| [pm-ai-skill](https://github.com/itxinfei/pm-ai-skill) | 产品经理 76 个能力模块的 AI 助手 | [npm](https://www.npmjs.com/package/@itxinfei/pm-ai-skill) |
+| [pm-ai-skill](https://github.com/itxinfei/itxinfei-pm-skill) | 产品经理 76 个能力模块的 AI 助手 | [npm](https://www.npmjs.com/package/@itxinfei/pm-ai-skill) |
 
 完整清单见 [项目导航](https://itxinfei.github.io/hub/)，按「在维护 / 学习归档」分开，支持搜索。
 

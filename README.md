@@ -18,13 +18,13 @@
 
 | 项目 | 做什么 | 演示 |
 | --- | --- | --- |
-| [心飞外卖](https://github.com/itxinfei/xfwm) | 堂食 + 外卖 + 配送三端一体，单 Jar 部署 | [打开](https://itxinfei-xfwm.pages.dev/xfwm/) |
-| [心飞物流](https://github.com/itxinfei/xfwl) | 寄件 → 调度 → 轨迹 → 签收结算，四端协同 | [打开](https://itxinfei-xfwl.pages.dev/xfwl/) |
-| [心飞家政](https://github.com/itxinfei/xfjz) | 用户下单、机构抢单、平台抽成 | [打开](https://itxinfei-xfjz.pages.dev/xfjz/) |
-| [心飞餐饮](https://github.com/itxinfei/xfcy) | 点餐、收银、挂账、经营报表的多租户 SaaS | [打开](https://itxinfei-xfcy.pages.dev/xfcy/) |
-| [心飞健康](https://github.com/itxinfei/xfjk) | 体检预约 + 健康评估，两条业务线共库 | [打开](https://itxinfei-xfjk.pages.dev/xfjk/) |
-| [心飞交友](https://github.com/itxinfei/xfjy) | 卡片匹配、圈子、短视频、IM 的社交平台 | [打开](https://itxinfei-xfjy.pages.dev/xfjy/) |
-| [心飞笔记](https://github.com/itxinfei/xfmd) | Windows 桌面 Markdown 编辑器，本地优先 | [仓库](https://github.com/itxinfei/xfmd) |
+| [心飞外卖](https://github.com/itxinfei/itxinfei-takeout) | 堂食 + 外卖 + 配送三端一体，单 Jar 部署 | [打开](https://itxinfei-xfwm.pages.dev/xfwm/) |
+| [心飞物流](https://github.com/itxinfei/itxinfei-logistics) | 寄件 → 调度 → 轨迹 → 签收结算，四端协同 | [打开](https://itxinfei-xfwl.pages.dev/xfwl/) |
+| [心飞家政](https://github.com/itxinfei/itxinfei-housekeeping) | 用户下单、机构抢单、平台抽成 | [打开](https://itxinfei-xfjz.pages.dev/xfjz/) |
+| [心飞餐饮](https://github.com/itxinfei/itxinfei-catering) | 点餐、收银、挂账、经营报表的多租户 SaaS | [打开](https://itxinfei-xfcy.pages.dev/xfcy/) |
+| [心飞健康](https://github.com/itxinfei/itxinfei-health) | 体检预约 + 健康评估，两条业务线共库 | [打开](https://itxinfei-xfjk.pages.dev/xfjk/) |
+| [心飞交友](https://github.com/itxinfei/itxinfei-social) | 卡片匹配、圈子、短视频、IM 的社交平台 | [打开](https://itxinfei-xfjy.pages.dev/xfjy/) |
+| [心飞笔记](https://github.com/itxinfei/itxinfei-markdown) | Windows 桌面 Markdown 编辑器，本地优先 | [仓库](https://github.com/itxinfei/itxinfei-markdown) |
 | [pm-ai-skill](https://github.com/itxinfei/itxinfei-pm-skill) | 产品经理 76 个能力模块的 AI 助手 | [npm](https://www.npmjs.com/package/@itxinfei/pm-ai-skill) |
 
 完整清单见 [项目导航](https://itxinfei.github.io/hub/)，按「在维护 / 学习归档」分开，支持搜索。

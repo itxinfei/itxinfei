@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+
+jobs:
+  static-site:
+    name: 静态站点门禁
+    runs-on: ubuntu-latest
+    # 品牌主页主仓（Cloudflare Pages 产物落 docs/），只做静态门禁：首页存在且无未替换占位符。
+    steps:
+      - uses: actions/checkout@v4
+      - name: 关键文件存在
+        run: |
+          set -e
+          test -f index.html || { echo "缺少 index.html"; exit 1; }
+      - name: HTML 不含未替换占位符
+        run: |
+          set -e
+          if grep -rn --include='*.html' -E '\{\{[A-Za-z][^}]*\}\}' index.html docs; then
+            echo "发现未替换的模板占位符"; exit 1
+          fi
+          echo "占位符检查通过"
